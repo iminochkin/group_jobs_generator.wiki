@@ -1,3 +1,5 @@
+## Job hierarchy generator for Jenkins test server
+
 ### Introduction
 
 Command line tool **group_jobs_generator.py** can be used for creation of any test jobs hierarchy on Jenkins server.
