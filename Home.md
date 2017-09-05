@@ -30,7 +30,7 @@ step2 (generate test jobs hierarchy): `python group_jobs_generator.py sync_jobs`
 
 Such jobs will be created by default:
 
-![](https://lh5.googleusercontent.com/v0B5T91Y92vRbgaoFlQkbmSF-BECNWByulL-WCkjXFhkwJc_KsyWKLPxHPfdPPRuPYdwuvcasVqyNeI=w2918-h1986-rw)
+![](https://drive.google.com/drive/folders/0B-wj69wW-dUqMmV4UGJrY3FvNGc)
 
 ![](https://lh4.googleusercontent.com/InUqVkWYLFR4U1ZRaS3Mcwj2R4Zw0sSZmsiq0U1cJWeWOJt_kFDUW7SVkQ0-Z40j_CXZLpA5xRrBmkI=w2918-h1986-rw)
 
