@@ -30,9 +30,9 @@ step2 (generate test jobs hierarchy): `python group_jobs_generator.py sync_jobs`
 
 Such jobs will be created by default:
 
-![](https://drive.google.com/file/d/0B-wj69wW-dUqRmN3bFpxeW1Kcnc/view?usp=sharing)
+![](http://gdurl.com/iPAX)
 
-![](https://lh4.googleusercontent.com/InUqVkWYLFR4U1ZRaS3Mcwj2R4Zw0sSZmsiq0U1cJWeWOJt_kFDUW7SVkQ0-Z40j_CXZLpA5xRrBmkI=w2918-h1986-rw)
+![](http://gdurl.com/ZxBPd)
 
 In order to build your own hierarchy you should provide your own [test_groups.py](https://github.com/iminochkin/group_jobs_generator/blob/master/test_groups.py) module and set its name to **GROUPS_MAP_MODULE_NAME** variable in [config.py](https://github.com/iminochkin/group_jobs_generator/blob/master/config.py) file.
 
