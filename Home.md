@@ -30,7 +30,7 @@ step2 (generate test jobs hierarchy): `python group_jobs_generator.py sync_jobs`
 
 Such jobs will be created by default:
 
-![](http://gdurl.com/iPAX)
+![](https://drive.google.com/file/d/0B-wj69wW-dUqRmN3bFpxeW1Kcnc/view?usp=sharing)
 
 ![](https://lh4.googleusercontent.com/InUqVkWYLFR4U1ZRaS3Mcwj2R4Zw0sSZmsiq0U1cJWeWOJt_kFDUW7SVkQ0-Z40j_CXZLpA5xRrBmkI=w2918-h1986-rw)
 
